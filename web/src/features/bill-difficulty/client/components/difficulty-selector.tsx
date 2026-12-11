@@ -85,8 +85,8 @@ export function DifficultySelector({
   };
 
   return (
-    <div className="flex items-center gap-2">
-      <span className="text-sm font-bold" style={labelStyle}>
+    <div className="flex items-center gap-1 sm:gap-2 shrink-0">
+      <span className="text-sm font-bold whitespace-nowrap" style={labelStyle}>
         <span className="hidden md:inline-block">説明をもっと</span>
         詳しく
       </span>

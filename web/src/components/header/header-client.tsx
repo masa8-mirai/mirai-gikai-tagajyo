@@ -28,14 +28,14 @@ export function HeaderClient({ difficultyLevel }: HeaderClientProps) {
   useOnPageView(() => sendDifficultyStateEvent(difficultyLevel));
 
   return (
-    <header className="px-3 fixed top-4 left-0 right-0 z-40 max-w-[1440px] mx-auto">
-      <div className="rounded-2xl bg-white shadow-sm mx-auto px-4 sm:px-6 lg:px-8">
+    <header className="px-2 sm:px-3 fixed top-4 left-0 right-0 z-40 max-w-[1440px] mx-auto">
+      <div className="rounded-2xl bg-white shadow-sm mx-auto px-3 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo / Site Title */}
-          <div className="flex items-center">
+          <div className="flex items-center min-w-0">
             <Link
               href={routes.home()}
-              className="flex items-center space-x-2"
+              className="flex items-center space-x-1.5 sm:space-x-2 min-w-0"
               aria-label="ホーム"
             >
               <Image
@@ -43,10 +43,10 @@ export function HeaderClient({ difficultyLevel }: HeaderClientProps) {
                 alt=""
                 width={48}
                 height={48}
-                className="shrink-0"
+                className="shrink-0 w-9 h-9 sm:w-12 sm:h-12"
               />
               <span
-                className="font-extrabold whitespace-nowrap text-lg sm:text-[22px]"
+                className="font-extrabold whitespace-nowrap truncate text-base sm:text-[22px]"
                 style={{ color: "#5B3A8E" }}
               >
                 みらい議会＠多賀城市
@@ -56,7 +56,7 @@ export function HeaderClient({ difficultyLevel }: HeaderClientProps) {
 
           {/* Navigation */}
           <nav
-            className="flex items-center space-x-2"
+            className="flex items-center space-x-1 sm:space-x-2 shrink-0"
             aria-label="補助ナビゲーション"
           >
             {showDifficultySelector && (
