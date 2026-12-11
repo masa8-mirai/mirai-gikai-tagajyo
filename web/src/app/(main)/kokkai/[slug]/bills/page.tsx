@@ -44,7 +44,7 @@ export default async function DietSessionBillsPage({ params }: Props) {
       {/* ヒーロー画像 */}
       <div className="relative w-full h-[285px]">
         <Image
-          src="/img/hero_background.png"
+          src="/img/hero_background.webp"
           alt={`${session.name}の議案一覧`}
           fill
           priority

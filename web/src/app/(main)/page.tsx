@@ -79,7 +79,7 @@ export default async function Home() {
       <Container className="pt-24 md:pt-5">
         <figure className="relative overflow-hidden rounded-2xl">
           <Image
-            src="/img/hero_background.png"
+            src="/img/hero_background.webp"
             alt="多賀城跡の門とあやめ園をイメージした風景"
             width={1920}
             height={1080}
