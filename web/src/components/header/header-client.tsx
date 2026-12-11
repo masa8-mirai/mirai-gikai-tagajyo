@@ -40,16 +40,17 @@ export function HeaderClient({ difficultyLevel }: HeaderClientProps) {
             >
               <Image
                 src="/img/logo.svg"
-                alt="みらい議会"
-                width={42}
-                height={36}
+                alt=""
+                width={48}
+                height={48}
+                className="shrink-0"
               />
-              <Image
-                src="/img/service-logo.svg"
-                alt="みらい議会"
-                width={115}
-                height={21}
-              />
+              <span
+                className="font-extrabold whitespace-nowrap text-lg sm:text-[22px]"
+                style={{ color: "#5B3A8E" }}
+              >
+                みらい議会＠多賀城市
+              </span>
             </Link>
           </div>
 
